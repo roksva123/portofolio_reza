@@ -1,0 +1,393 @@
+:root {
+	--primary: #007bff;
+	--bg: #010101;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	outline: none;
+	border: none;
+	text-decoration: none;
+}
+
+body {
+	font-family: "Poppins", sans-serif;
+	color: #fff;
+	background-color: var(--bg);
+}
+
+
+/* Navbar */
+.navbar1 {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 1.4rem 5%;
+	background-color: rgba(1, 1, 1, 0.8);
+	border-bottom: 1px solid var(--primary);
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 9999;
+}
+
+.navbar-brand {
+	font-size: 2rem;
+	font-weight: 700;
+	color: #fff;
+	font-style: italic;
+}
+
+.navbar-brand span {
+	color: var(--primary);
+}
+
+.navbar-nav1 a {
+	color: #fff;
+	display: inline-block;
+	font-size: 1.3rem;
+	font-weight: 600;
+	margin: 0 1rem;
+	text-decoration: none;
+}
+
+.navbar-nav1 a:hover {
+	color: var(--primary);
+}
+
+.navbar1 .navbar-nav1 a::after {
+	content: "";
+	display: block;
+	padding-bottom: 0.5rem;
+	border-bottom: 0.1rem solid var(--primary);
+	transform: scaleX(0);
+}
+
+.navbar1 .navbar-nav a:hover::after {
+	transform: scaleX(0.5);
+	transition: 0.2s linear;
+}
+
+.navbar1 .navbar-extra a {
+	color: #fff;
+	margin: 0 0.5rem;
+}
+
+.navbar1 .navbar-extra a:hover {
+	color: var(--primary);
+}
+
+#menu-minuman {
+	display: none;
+}
+
+/* Hero */
+.hero {
+	background: url("img/adrien-olichon-RCAhiGJsUUE-unsplash.jpg") no-repeat center center;
+	background-size: cover;
+	padding-top: 20%;
+	padding-bottom: 20%;
+	color: #fffff0;
+	font-family: cursive;
+	border-bottom: 1px solid var(--primary);
+}
+
+.container {
+	justify-content: center;
+}
+
+.banner h4 {
+	text-shadow: 6px 6px 8px black;
+}
+
+.banner h3 {
+	text-shadow: 6px 6px 8px black;
+}
+
+/* Tentang Saya */
+.about,
+.kontak {
+	padding: 8rem 8% 2rem;
+}
+
+.about {
+	background-image: url("img/background.jpg");
+	background-position: center;
+}
+
+.about-judul h3,
+.kontak h2 {
+	text-align: center;
+	font-size: 2.6rem;
+	margin-bottom: 3rem;
+	color: #fff;
+}
+
+.about-judul h3 span,
+.kontak h2 span {
+	color: var(--primary);
+}
+
+.about .row {
+	display: flex;
+}
+
+.about .row .about-img {
+	flex: 1 1 45rem;
+}
+
+.about .row .about-text {
+	flex: 1 1 35rem;
+	padding: 0 1rem;
+}
+
+.about-img img {
+	width: 50%;
+	border-radius: 20%;
+	margin-left: 10rem;
+	box-shadow: 6px 6px 8px rgba(0, 0, 0, 0.5);
+}
+
+.about-text {
+	color: #fff;
+	flex: 1 1 35rem;
+	padding: 0 1rem;
+}
+
+.about-text h3 {
+	font-weight: 600;
+	font-size: 1.8rem;
+	margin-bottom: 1rem;
+}
+
+.about-text p {
+	margin-bottom: 0.8rem;
+	font-size: 1.4rem;
+	font-weight: 100;
+	line-height: 1.6;
+}
+
+/* Skill */
+.skils {
+	padding: 6rem 1rem;
+	border-bottom: 1px solid var(--primary);
+	border-top: 1px solid var(--primary);
+}
+
+#skils {
+	font-family: cursive;
+}
+
+.skil {
+	display: inline-block;
+	border-radius: 50%;
+	width: 100px;
+	height: 100px;
+	margin: auto;
+	color: #fffff0;
+	background-color: var(--primary);
+	padding: 0;
+	margin-top: 6rem;
+}
+
+.container1 {
+	color: #fff;
+}
+
+.container1 h4 {
+	padding-top: 1rem;
+}
+
+.skil i {
+	position: relative;
+	top: 30px;
+}
+
+.container h3 {
+	color: #fff;
+}
+
+/* Project */
+.project {
+	border-bottom: 1px solid var(--primary);
+}
+
+.card {
+	margin: 0rem 4rem;
+	margin-bottom: 8rem;
+}
+
+.container p {
+	color: #fff;
+}
+
+/* Contact Section */
+.kontak .row {
+	display: flex;
+	margin-top: 2rem;
+}
+
+.kontak h2 {
+	margin-bottom: 1rem;
+}
+
+.kontak p {
+	text-align: center;
+	max-width: 30rem;
+	margin: auto;
+	font-size: 1rem;
+	font-weight: 100;
+	line-height: 1.6;
+}
+
+.kontak .row img {
+	border-radius: 20%;
+}
+
+.kontak .row .foto {
+	flex: 1 1 45rem;
+	width: 50%;
+	object-fit: cover;
+}
+
+.kontak .row form {
+	flex: 1 1 45rem;
+	padding: 5rem 2rem;
+	text-align: center;
+}
+
+.kontak .row form .input-group {
+	display: flex;
+	align-items: center;
+	margin-top: 2rem;
+	background-color: var(--bg);
+	border: 1px solid #eee;
+	padding-left: 2rem;
+}
+
+.kontak .row form .input-group input {
+	width: 100%;
+	padding: 2rem;
+	font-size: 1.7rem;
+	background: none;
+	color: #fff;
+}
+.kontak .row form .input-group textarea {
+	width: 100%;
+	padding: 2rem;
+	font-size: 1.7rem;
+	background: none;
+	color: #fff;
+	vertical-align: top;
+}
+
+.kontak .row form .btn {
+	margin-top: 3rem;
+	display: inline-block;
+	padding: 1rem 3rem;
+	font-size: 1.7rem;
+	color: #fff;
+	background-color: var(--primary);
+	cursor: pointer;
+}
+
+/* Footer */
+
+.card1 {
+	padding: 1rem 4rem;
+	color: #fff;
+}
+
+.card-header i {
+	margin: 0 2rem;
+}
+
+/* Tampilan perangkat */
+
+/* Laptop */
+@media (max-width: 1366px) {
+	html {
+		font-size: 75%;
+	}
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+	html {
+		font-size: 62.5%;
+	}
+
+	#menu-minuman {
+		display: inline-block;
+	}
+
+	.navbar1 .navbar-nav1 {
+		position: absolute;
+		top: 100%;
+		right: -100%;
+		background-color: #fff;
+		width: 30rem;
+		height: 100vh;
+		transition: 0.3s;
+	}
+
+	.navbar1 .navbar-nav1.active {
+		right: 0;
+	}
+
+	.navbar1 .navbar-nav1 a {
+		color: var(--bg);
+		display: block;
+		margin: 1.5rem;
+		padding: 0.5rem;
+		font-size: 2rem;
+	}
+
+	.navbar1 .navbar-nav1 a::after {
+		transform-origin: 0 0;
+	}
+
+	.navbar1 .navbar-nav1 a:hover::after {
+		transform: scaleX(0.2);
+	}
+
+	.about .row {
+		flex-wrap: wrap;
+	}
+
+	.about .row .about-img img {
+		height: 30rem;
+		object-fit: cover;
+		object-position: center;
+	}
+
+	.about .row .about-text {
+		padding: 5;
+	}
+
+	.about .row .about-text h3 {
+		margin-top: 1rem;
+		font-size: 2rem;
+	}
+
+	.kontal .row {
+		flex-wrap: wrap;
+	}
+
+	.kontak .row .map {
+		height: 30rem;
+	}
+
+	.kontak .row form {
+		padding-top: 0;
+	}
+}
+
+/* Handphone */
+@media (max-width: 450px) {
+	html {
+		font-size: 55%;
+	}
+}
